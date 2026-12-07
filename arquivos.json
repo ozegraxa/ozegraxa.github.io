@@ -1,0 +1,20 @@
+[
+  {
+    "arquivo": "caderno-manutencao-ze-graxa.pdf",
+    "titulo": "Caderno de Manutenção do Zé",
+    "descricao": "Edição antes de pegar estrada: pneus, motor, freios, elétrica e documentos, com espaço para anotar a data e o km de cada checagem.",
+    "categoria": "Manutenção",
+    "palavras": "pneu estepe calibragem óleo motor água radiador arrefecimento freio fluido elétrica bateria luzes documentos viagem estrada revisão",
+    "capa": "img/capa-caderno.jpg",
+    "novo": true
+  },
+  {
+    "arquivo": "checklist-ze-graxa-viagem.pdf",
+    "titulo": "Checklist do Zé: antes de pegar estrada",
+    "descricao": "Os 5 itens do vídeo e mais 6 em 5 minutos. Dá pra fazer na garagem, em uns 20 minutos, sem ferramenta.",
+    "categoria": "Viagem",
+    "palavras": "pneu estepe calibragem óleo água radiador freio fluido palheta limpador lavador luzes bateria triângulo macaco documentos viagem estrada",
+    "capa": "img/capa-checklist.jpg",
+    "novo": false
+  }
+]
