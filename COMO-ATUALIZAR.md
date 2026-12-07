@@ -1,4 +1,5 @@
 # Como colocar um arquivo novo no site do Zé Graxa
+nSite no ar: **https://ozegraxa.github.io** (o link da bio).
 
 O site tem duas partes que importam:
 - a pasta **`arquivos/`**, onde ficam os PDFs (ou qualquer arquivo) para baixar;
@@ -10,7 +11,7 @@ Coloque o arquivo novo em qualquer pasta e me diga:
 Eu copio para `arquivos/`, adiciono na lista e publico.
 
 ## Fazendo você mesmo, pelo site do GitHub
-1. Abra o repositório do site no GitHub e entre na pasta `arquivos`.
+1. Entre no GitHub com a conta **ozegraxa**, abra https://github.com/ozegraxa/ozegraxa.github.io e entre na pasta `arquivos`.
 2. Clique em **Add file → Upload files**, arraste o PDF e clique em **Commit changes**.
 3. Volte para a pasta principal, abra `arquivos.json` e clique no lápis (editar).
 4. Copie um bloco existente e troque os dados. Exemplo:
